@@ -70,7 +70,7 @@
     placeholder: ['Placeholder', 'Заглушка'], tg_channel: ['Telegram channel', 'Telegram-канал'], tg_contact: ['Telegram (fastest)', 'Telegram (быстрее всего)'], email: ['Email', 'Почта'],
     copy: ['Copy', 'Копировать'], copied: ['Copied', 'Скопировано'], join: ['Join the channel', 'Вступить в канал'],
     band_t: ['Continue the conversation <em>on Telegram.</em>', 'Продолжим разговор <em>в Telegram.</em>'], band_b: ['Open the channel', 'Открыть канал'],
-    footer_p: ['Talking Cells explains difficult science in simple language, so that it is available to everyone. Articles marked Draft are waiting for the editor\u2019s final check.', 'Talking Cells объясняет сложную науку простым языком, чтобы она была доступна каждому. Статьи с пометкой «Черновик» ждут финальной проверки редактора.'],
+    footer_p: ['Talking Cells explains difficult science in simple language, so that it is available to everyone.', 'Talking Cells объясняет сложную науку простым языком, чтобы она была доступна каждому.'],
     nf_t: ['This page <em>doesn\u2019t exist.</em>', 'Такой страницы <em>нет.</em>'], nf_b: ['Back to the homepage', 'На главную'],
     soundnote: ['The audio did not load here. The Claude preview can block files from other sites; the published site plays them. You can also open the file directly:', 'Аудио не загрузилось. Окно предпросмотра в Claude может блокировать файлы с других сайтов, на опубликованном сайте они играют. Можно также открыть файл напрямую:'], open_audio: ['Open audio in a new tab', 'Открыть аудио в новой вкладке'],
     noaudio: ['No audio file is attached yet.', 'Аудиофайл ещё не прикреплён.'],
@@ -306,7 +306,7 @@
       '<div style="display:flex;gap:1.2rem;flex-wrap:wrap"><a class="tlink" href="#episode-' + e.id + '">' + t('ep_page') + ' ' + I.arrow + '</a><a class="tlink" href="#practice-ep-' + e.id + '">' + t('take_quiz') + ' ' + I.arrow + '</a></div></div></div></article>';
   }
   function arCard(a) {
-    return '<a class="acard" href="#article-' + a.id + '">' + art(a, '', '', false) + '<div class="tx"><div class="meta">' + lvBadge(a.level) + '<span>' + a.readMin + ' ' + t('min_read') + '</span>' + (a.draft ? '<span class="badge warn">' + t('draft') + '</span>' : '') + '</div><h3>' + esc(a.title) + '</h3><p class="i">' + esc(a.intro) + '</p></div></a>';
+    return '<a class="acard" href="#article-' + a.id + '">' + art(a, '', '', false) + '<div class="tx"><div class="meta">' + lvBadge(a.level) + '<span>' + a.readMin + ' ' + t('min_read') + '</span>' + '' + '</div><h3>' + esc(a.title) + '</h3><p class="i">' + esc(a.intro) + '</p></div></a>';
   }
   function viewHome() {
     var E = S.episodes, feat = E[0];
@@ -384,11 +384,11 @@
     var body = a.body.map(function (b) { if (typeof b === 'string') return '<p>' + esc(b) + '</p>'; if (b.h) return '<h2>' + esc(b.h) + '</h2>'; if (b.quote) return '<blockquote>' + esc(b.quote) + '</blockquote>'; return ''; }).join('');
     var next = S.articles.filter(function (x) { return x.id !== a.id; }).slice(0, 3);
     return '<div class="view"><article class="wrap"><header class="a-head"><div class="crumbs"><a href="#articles">' + t('back_art') + '</a><span>/</span><a href="#topic-' + tp.id + '">' + esc(loc(tp.name)) + '</a></div>' +
-      '<div class="meta">' + lvBadge(a.level) + '<span>' + esc(loc(tp.name)) + '</span>' + dot + '<span>' + a.readMin + ' ' + t('min_read') + '</span>' + (a.draft ? '<span class="badge warn">' + t('draft') + '</span>' : '') + '</div>' +
+      '<div class="meta">' + lvBadge(a.level) + '<span>' + esc(loc(tp.name)) + '</span>' + dot + '<span>' + a.readMin + ' ' + t('min_read') + '</span>' + '' + '</div>' +
       '<h1>' + esc(a.title) + '</h1><p class="intro">' + esc(a.intro) + '</p></header><div class="a-cover">' + art(a, '', '', true) + '</div><div class="prose">' + body + '</div>' +
       '<section class="blk" style="margin-top:3rem">' + secHead(t('vocab_k'), t('vocab_ar')) + glossHTML(a.glossary) + '</section>' +
       '<section class="blk" id="practice">' + secHead(t('check_k'), t('check_h')) + quizShell() + '</section>' +
-      '<section class="blk"><div class="narrow"><span class="kicker">' + t('refs_h') + '</span><div style="height:1rem"></div>' + refsHTML(a.refs || []) + (a.draft ? '<p class="refs-note">' + t('refs_note_ar') + '</p>' : '') + '</div></section>' +
+      '<section class="blk"><div class="narrow"><span class="kicker">' + t('refs_h') + '</span><div style="height:1rem"></div>' + refsHTML(a.refs || []) + '' + '</div></section>' +
       '<section class="blk">' + secHead(t('art_k'), t('new_ar')) + '<div class="egrid three">' + next.map(arCard).join('') + '</div></section></article></div>';
   }
 

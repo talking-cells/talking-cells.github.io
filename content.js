@@ -190,7 +190,7 @@ window.SITE = {
         { type: "think", q: "Think of a story, series or mystery you could not stop thinking about. What question stayed in your head?", hint: "Try to write the question in one sentence. Then try to explain why the answer mattered to you." }
       ],
       vocabQuiz: 3,
-      quizDraft: true,
+      quizDraft: false,
       refs: [
         "Loewenstein G. (1994). The psychology of curiosity: a review and reinterpretation. Psychological Bulletin, 116(1), 75–98.",
         "Gruber MJ, Gelman BD, Ranganath C. (2014). States of curiosity modulate hippocampus-dependent learning via the dopaminergic circuit. Neuron, 84(2), 486–496."
@@ -202,7 +202,7 @@ window.SITE = {
   /* body: a plain text line is a paragraph, {h:""} a heading, {quote:""} a pull quote */
   articles: [
     {
-      id: "why-curiosity-helps-you-learn", level: "a2b1", topic: "neuroscience", draft: true, art: "neuro", seed: 31, image: "",
+      id: "why-curiosity-helps-you-learn", level: "a2b1", topic: "neuroscience", art: "neuro", seed: 31, image: "",
       title: "Why curiosity helps you learn",
       intro: "When you really want to know something, you remember more. Your brain helps you.",
       date: "2026-12-21", readMin: 3,
@@ -238,7 +238,7 @@ window.SITE = {
       ]
     },
     {
-      id: "taxi-drivers-and-the-adult-brain", level: "b2c1", topic: "neuroscience", draft: true, art: "vessels", seed: 40, image: "",
+      id: "taxi-drivers-and-the-adult-brain", level: "b2c1", topic: "neuroscience", art: "vessels", seed: 40, image: "",
       title: "Taxi drivers and the plastic adult brain",
       intro: "For decades, textbooks described the adult brain as fixed. London\u2019s cab drivers helped to change that view.",
       date: "2026-12-21", readMin: 5,
@@ -281,7 +281,7 @@ window.SITE = {
       ]
     },
     {
-      id: "how-flowers-talk-to-bees", level: "a2b1", topic: "plants", draft: true, art: "bloom", seed: 14, image: "",
+      id: "how-flowers-talk-to-bees", level: "a2b1", topic: "plants", art: "bloom", seed: 14, image: "",
       title: "How flowers talk to bees",
       intro: "Flowers cannot walk or call. But they can send signals, and bees understand them.",
       date: "2026-12-21", readMin: 3,
@@ -318,7 +318,7 @@ window.SITE = {
       ]
     },
     {
-      id: "why-leaves-change-colour", level: "b1b2", topic: "plants", draft: true, art: "tree", seed: 17, image: "",
+      id: "why-leaves-change-colour", level: "b1b2", topic: "plants", art: "tree", seed: 17, image: "",
       title: "Why do leaves change colour in autumn?",
       intro: "Most of the colours were there all summer. Autumn simply takes away the green.",
       date: "2026-12-21", readMin: 4,
@@ -356,7 +356,7 @@ window.SITE = {
       ]
     },
     {
-      id: "how-bats-see-with-sound", level: "a2b1", topic: "animals", draft: true, art: "flow", seed: 25, image: "",
+      id: "how-bats-see-with-sound", level: "a2b1", topic: "animals", art: "flow", seed: 25, image: "",
       title: "How bats see with sound",
       intro: "Bats are not blind. But in the dark, they use something better than eyes.",
       date: "2026-12-21", readMin: 3,
@@ -392,7 +392,7 @@ window.SITE = {
       ]
     },
     {
-      id: "octopus-a-mind-built-differently", level: "b1b2", topic: "animals", draft: true, art: "cells", seed: 33, image: "",
+      id: "octopus-a-mind-built-differently", level: "b1b2", topic: "animals", art: "cells", seed: 33, image: "",
       title: "Octopus: a mind built differently",
       intro: "Octopuses share no recent ancestor with us. Their intelligence evolved on a completely separate path.",
       date: "2026-12-21", readMin: 4,
@@ -429,7 +429,7 @@ window.SITE = {
       ]
     },
     {
-      id: "birds-and-the-magnetic-compass", level: "b2c1", topic: "animals", draft: true, art: "waves", seed: 28, image: "",
+      id: "birds-and-the-magnetic-compass", level: "b2c1", topic: "animals", art: "waves", seed: 28, image: "",
       title: "The bird with a compass in its eyes",
       intro: "Migratory birds cross continents without a map. How they sense direction is still an open question.",
       date: "2026-12-21", readMin: 5,
@@ -470,7 +470,7 @@ window.SITE = {
       ]
     },
     {
-      id: "bacteria-in-your-yogurt", level: "a2b1", topic: "microbiology", draft: true, art: "micro", seed: 44, image: "",
+      id: "bacteria-in-your-yogurt", level: "a2b1", topic: "microbiology", art: "micro", seed: 44, image: "",
       title: "Bacteria in your yogurt",
       intro: "Some bacteria make us ill. Others make our breakfast.",
       date: "2026-12-21", readMin: 3,
@@ -507,7 +507,7 @@ window.SITE = {
       ]
     },
     {
-      id: "evolution-in-a-hospital-ward", level: "b2c1", topic: "microbiology", draft: true, art: "dna", seed: 52, image: "",
+      id: "evolution-in-a-hospital-ward", level: "b2c1", topic: "microbiology", art: "dna", seed: 52, image: "",
       title: "Evolution in a hospital ward",
       intro: "Antibiotic resistance is not medicine failing to adapt. It is natural selection, happening at a speed we can measure.",
       date: "2026-12-21", readMin: 5,
@@ -561,7 +561,7 @@ window.SITE = {
     founderImage: "", /* paste a link to your photo here, for example "aidana.jpg" */
     founderBio: {
       en: "I\u2019m a student from Kazakhstan, and biology is the subject that never lets me get bored. Cells talk to each other all day, in chemical signals and tiny electric pulses, yet most explanations make that conversation sound like a foreign language. I started Talking Cells to translate it: to take the big, difficult ideas of biology and tell them in plain, warm words, so that anyone, from anywhere, can follow along and feel a little more at home in their own body.",
-      ru: "Я студентка из Казахстана, и биология \u2014 предмет, с которым мне никогда не скучно. Клетки весь день разговаривают друг с другом на языке химических сигналов и крошечных электрических импульсов, а в большинстве объяснений этот разговор звучит как иностранный язык. Я создала Talking Cells, чтобы перевести его: взять большие и сложные идеи биологии и рассказать их простыми, тёплыми словами, чтобы любой человек из любой точки мира мог следить за мыслью и чувствовать себя чуть увереннее в собственном теле."
+      ru: "Я ученица старших классов из Казахстана, и биология \u2014 предмет, с которым мне никогда не скучно. Клетки весь день разговаривают друг с другом на языке химических сигналов и крошечных электрических импульсов, а в большинстве объяснений этот разговор звучит как иностранный язык. Я создала Talking Cells, чтобы перевести его: взять большие и сложные идеи биологии и рассказать их простыми, тёплыми словами, чтобы любой человек из любой точки мира мог следить за мыслью и чувствовать себя чуть увереннее в собственном теле."
     },
     vision: {
       en: "A library where anyone, whatever their English or their science background, can listen, read and check themselves: short episodes, clear articles, honest sources, and words that finally make sense.",
